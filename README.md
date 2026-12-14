@@ -17,7 +17,7 @@
 
 #### 📂 Что можно посмотреть в репозиториях
 
-* **[qa-portfolio](https://github.com/r0dni/qa-portfolio)** *(создадим следующим шагом)* — примеры тестовой документации: чек-листы, тест-кейсы, баг-репорты, коллекции Postman и SQL-запросы.
+* **[qa-portfolio](https://github.com/r0dni/qa-portfolio)** — примеры тестовой документации: чек-листы, тест-кейсы, баг-репорты, коллекции Postman и SQL-запросы.
 * **[r0dni.github.io](https://github.com/r0dni/r0dni.github.io)** — мой сайт-визитка с резюме и контактами.
 * **[video-speed-controller](https://github.com/r0dni/video-speed-controller)** и **[cs2-profile-checker](https://github.com/r0dni/cs2-profile-checker)** — пет-проекты (расширения для Chrome и Node.js), которые показывают, что я понимаю, как устроен фронтенд, DOM и работа с API изнутри.
 
