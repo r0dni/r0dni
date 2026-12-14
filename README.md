@@ -7,10 +7,10 @@
 
 ## 📊 Статистика GitHub
 
-![](https://github-readme-stats.vercel.app/api?hide_rank=true&hide=issues,contribs&show_icons=true&locale=ru&langs_count=6&card_width=320&username=r0dni&theme=dark)
-![](https://github-readme-stats.vercel.app/api/top-langs/?layout=donut&langs_count=6&hide_progress=true&username=r0dni&theme=dark)
-
-![](https://github-readme-activity-graph.vercel.app/graph?&theme=github-compact&username=r0dni)
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?hide_rank=true&hide=issues,contribs&show_icons=true&locale=ru&langs_count=6&card_width=320&username=r0dni&theme=dark" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?layout=donut&langs_count=6&hide_progress=true&username=r0dni&theme=dark" alt="Top Languages" />
+</p>
 
 <br>
 
@@ -20,7 +20,7 @@
   <img src="https://user-images.githubusercontent.com/25181517/192107860-9a9f0894-0e34-4ab3-964d-6297ee4c00e9.png" title="SOAP" alt="SOAP" width="40" height="40"/>&nbsp;
   <img src="https://user-images.githubusercontent.com/25181517/192107858-fe19f043-c502-4009-8c47-476fc89718ad.png" title="REST" alt="REST" width="40" height="40"/>&nbsp;
   <img src="https://user-images.githubusercontent.com/25181517/186711335-a3729606-5a78-4496-9a36-06efcc74f800.png" title="Swagger" alt="Swagger" width="40" height="40"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JSON.svg" title="JSON" alt="JSON" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/json/json-original.svg" title="JSON" alt="JSON" width="40" height="40"/>
 </div>
 
 * Проектирование и поддержка коллекций в Postman (окружения, переменные, pre-request и test-скрипты на JS).
@@ -57,7 +57,7 @@
 <div>
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg" title="PostgreSQL / SQL" alt="PostgreSQL" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/MongoDB.svg" title="MongoDB" alt="MongoDB" width="40" height="40"/>&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/DBeaver_logo.svg/512px-DBeaver_logo.svg.png" title="DBeaver" alt="DBeaver" width="40" height="40"/>&nbsp;
+ <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbeaver/dbeaver-original.svg" title="DBeaver" alt="DBeaver" width="40" height="40"/>
 </div>
 
 * Проверка целостности и консистентности данных в PostgreSQL (сложные SELECT, JOIN, группировки) и MongoDB.
@@ -67,7 +67,7 @@
   <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/4b/7d/d4/4b7dd461-16e6-e245-af56-512fc8aa21e5/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/460x0w.webp" title="Yandex Tracker" alt="Yandex Tracker" width="40" height="40"/>&nbsp;
   <img src="https://docs.testit.software/images/testit_logo_icon_blue.png" title="Test IT" alt="Test It" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Obsidian-Dark.svg" title="Obsidian" alt="Obsidian" width="40" height="40"/>&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Miro_logo.png" title="Miro" alt="Miro" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/miro/FFD02F" title="Miro" alt="Miro" width="40" height="40"/>
 </div>
 
 * Составление тест-планов, чек-листов, тест-кейсов и декомпозиция требований в Test IT, Яндекс.Трекер, Miro.
